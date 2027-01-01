@@ -1,0 +1,32 @@
+{
+  "name": "pageverte",
+  "version": "0.1.0",
+  "description": "Mesure d'empreinte carbone de sites web : CLI gratuite, open source et zéro dépendance.",
+  "type": "module",
+  "main": "./src/analyze.js",
+  "exports": {
+    ".": "./src/analyze.js",
+    "./carbon": "./src/carbon.js",
+    "./report": "./src/report.js"
+  },
+  "bin": {
+    "pageverte": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js analyze examples/site-demo"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "carbon",
+    "co2",
+    "eco-design",
+    "web",
+    "cli",
+    "sobriety",
+    "green"
+  ],
+  "license": "MIT"
+}

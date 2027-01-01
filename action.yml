@@ -1,0 +1,34 @@
+name: Pageverte
+description: Mesure l'empreinte carbone d'un site, génère un badge SVG et bloque la CI si le budget CO2e est dépassé.
+author: Pageverte
+inputs:
+  path:
+    description: Dossier, fichier HTML ou URL à analyser (défaut : repertoire de travail).
+    required: false
+    default: .
+  budget:
+    description: Budget en grammes de CO2e par vue. La action échoue si dépassé.
+    required: false
+    default: ''
+  badge:
+    description: Chemin de sortie du badge SVG (optionnel).
+    required: false
+    default: ''
+  html:
+    description: Chemin de sortie du rapport HTML autonome (optionnel).
+    required: false
+    default: ''
+  carbon-intensity:
+    description: Intensité carbone de l'électricité en gCO2e/kWh (défaut 450).
+    required: false
+    default: '450'
+  max-resources:
+    description: Nombre maximal de ressources analysées (défaut 40).
+    required: false
+    default: '40'
+runs:
+  using: node20
+  main: github-action.js
+branding:
+  icon: feather
+  color: green
